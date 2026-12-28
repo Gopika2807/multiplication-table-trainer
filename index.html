@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplication Table Trainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Multiplication Table Trainer</h1>
+    <p>Practice your multiplication tables</p>
+
+    <label>Select Table:</label>
+
+    <select id="table">
+        <option value="1">1 Table</option>
+        <option value="2">2 Table</option>
+        <option value="3">3 Table</option>
+        <option value="4">4 Table</option>
+        <option value="5">5 Table</option>
+        <option value="6">6 Table</option>
+        <option value="7">7 Table</option>
+        <option value="8">8 Table</option>
+        <option value="9">9 Table</option>
+        <option value="10">10 Table</option>
+        <option value="11">11 Table</option>
+        <option value="12">12 Table</option>
+        <option value="13">13 Table</option>
+        <option value="14">14 Table</option>
+        <option value="15">15 Table</option>
+        <option value="16">16 Table</option>
+        <option value="17">17 Table</option>
+        <option value="18">18 Table</option>
+        <option value="19">19 Table</option>
+        <option value="20">20 Table</option>
+    </select>
+
+    <h2 id="question">2 × 1 = ?</h2>
+
+    <input type="number" id="answer"
+           placeholder="Enter your answer">
+
+    <button onclick="checkAnswer()">Check Answer</button>
+
+    <h3 id="result"></h3>
+
+    <button onclick="nextQuestion()">Next Question</button>
+
+    <hr>
+
+    <h3>Score Board</h3>
+
+    <p>Correct: <span id="correct">0</span></p>
+    <p>Wrong: <span id="wrong">0</span></p>
+
+    <button onclick="resetGame()">Reset Game</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
